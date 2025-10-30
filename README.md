@@ -4,8 +4,8 @@
 #
 # Comandos úteis
 # 
-# 1) Criar e ativar o ambiente virtual
-# python -m venv .venv . .\.venv\Scripts\Activate.ps1
+# 1) Ativar o ambiente virtual
+# . .\.venv\Scripts\Activate.ps1 
 #
 # 2) Instalar dependencias
 # pip install -r requirements.txt
