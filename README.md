@@ -2,9 +2,7 @@
 # (Ricart–Agrawala + Relógio de Lamport + gRPC)
 # Este projeto implementa vários clientes inteligentes que disputam uma seção crítica usando o algoritmo de Ricart–Agrawala com relógios de Lamport, e um servidor de impressão “burro” que só recebe e imprime. A comunicação é via gRPC.
 #
-# =========================
-# README — comandos úteis
-# =========================
+# Comandos úteis
 # 
 # 1) Criar e ativar o ambiente virtual
 # python -m venv .venv . .\.venv\Scripts\Activate.ps1
