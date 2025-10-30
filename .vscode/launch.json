@@ -1,0 +1,63 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Printer Server",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/printer_server.py",
+      "console": "integratedTerminal",
+      "args": ["--port", "50051"],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "justMyCode": true
+    },
+    {
+      "name": "Client 1 (RA)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/client_node.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--id", "1",
+        "--server", "localhost:50051",
+        "--port", "50052",
+        "--clients", "localhost:50052,localhost:50053,localhost:50054"
+      ],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "justMyCode": true
+    },
+    {
+      "name": "Client 2 (RA)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/client_node.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--id", "2",
+        "--server", "localhost:50051",
+        "--port", "50053",
+        "--clients", "localhost:50052,localhost:50053,localhost:50054"
+      ],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "justMyCode": true
+    },
+    {
+      "name": "Client 3 (RA)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/client_node.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--id", "3",
+        "--server", "localhost:50051",
+        "--port", "50054",
+        "--clients", "localhost:50052,localhost:50053,localhost:50054"
+      ],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "justMyCode": true
+    }
+  ],
+  "compounds": [
+    { "name": "Server + 3 Clients (RA)", "configurations": ["Printer Server", "Client 1 (RA)", "Client 2 (RA)", "Client 3 (RA)"] }
+  ]
+}
