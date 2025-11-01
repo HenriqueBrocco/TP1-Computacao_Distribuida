@@ -18,7 +18,7 @@ class PrintingService(pb2_grpc.PrintingServiceServicer):
             lamport_timestamp=request.lamport_timestamp,
         )
 
-# Cria o servidor gRPC
+# Cria o servidor gRP
 def serve(port: int):
     server = grpc.server(futures.ThreadPoolExecutor(max_workers=8))
     pb2_grpc.add_PrintingServiceServicer_to_server(PrintingService(), server)
